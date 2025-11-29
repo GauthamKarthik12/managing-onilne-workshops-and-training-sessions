@@ -1,0 +1,48 @@
+import type { Workshop } from './definitions';
+
+export const workshops: Workshop[] = [
+  {
+    id: '1',
+    title: 'Advanced React Patterns',
+    description: 'Dive deep into advanced React concepts like hooks, context, and performance optimization.',
+    instructor: 'Jane Doe',
+    date: '2024-09-15',
+    duration: '3 hours',
+    category: 'Frontend',
+    imageUrl: 'https://picsum.photos/seed/ws1/600/400',
+    imageHint: 'coding laptop',
+  },
+  {
+    id: '2',
+    title: 'Node.js for Beginners',
+    description: 'Learn the fundamentals of Node.js and build your first backend server.',
+    instructor: 'John Smith',
+    date: '2024-09-20',
+    duration: '2.5 hours',
+    category: 'Backend',
+    imageUrl: 'https://picsum.photos/seed/ws4/600/400',
+    imageHint: 'data center',
+  },
+  {
+    id: '3',
+    title: 'UI/UX Design Fundamentals',
+    description: 'Discover the principles of great user interface and user experience design.',
+    instructor: 'Alice Johnson',
+    date: '2024-10-01',
+    duration: '4 hours',
+    category: 'Design',
+    imageUrl: 'https://picsum.photos/seed/ws3/600/400',
+    imageHint: 'UI design',
+  },
+  {
+    id: '4',
+    title: 'Project Management Agile Methods',
+    description: 'Master agile methodologies like Scrum and Kanban for effective project management.',
+    instructor: 'Mike Brown',
+    date: '2024-10-05',
+    duration: '3 hours',
+    category: 'Management',
+    imageUrl: 'https://picsum.photos/seed/ws2/600/400',
+    imageHint: 'team collaboration',
+  },
+];

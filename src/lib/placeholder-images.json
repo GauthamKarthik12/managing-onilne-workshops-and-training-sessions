@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "workshop-1",
+      "description": "A person coding on a laptop with lines of code visible on the screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1672385277648-85eddc237a2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb2RpbmclMjBsYXB0b3B8ZW58MHx8fHwxNzY0NDIzOTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coding laptop"
+    },
+    {
+      "id": "workshop-2",
+      "description": "A group of people collaborating around a table with laptops and papers.",
+      "imageUrl": "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NjQ0MjkxODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team collaboration"
+    },
+    {
+      "id": "workshop-3",
+      "description": "A person sketching a user interface design on a whiteboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1621111848501-8d3634f82336?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxVSSUyMGRlc2lnbnxlbnwwfHx8fDE3NjQzNTUxOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "UI design"
+    },
+    {
+      "id": "workshop-4",
+      "description": "A server room with racks of networking equipment.",
+      "imageUrl": "https://images.unsplash.com/photo-1580106815433-a5b1d1d53d85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkYXRhJTIwY2VudGVyfGVufDB8fHx8MTc2NDQyMzE4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data center"
+    }
+  ]
 }
